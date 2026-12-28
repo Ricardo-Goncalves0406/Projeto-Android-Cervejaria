@@ -1,0 +1,15 @@
+{
+    "name": "cervejaria/api",
+    "description": "API REST da Cervejaria Online (Yii2)",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "yiisoft/yii2": "~2.0.45"
+    },
+    "config": {
+        "allow-plugins": { "yiisoft/yii2-composer": true }
+    },
+    "repositories": [
+        { "type": "composer", "url": "https://asset-packagist.org" }
+    ]
+}

@@ -1,0 +1,3 @@
+# Só a pasta web/ pode ser acedida pelo browser
+RewriteEngine on
+RewriteRule ^(?!web(/|$)) - [F,L]

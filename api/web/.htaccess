@@ -1,0 +1,10 @@
+RewriteEngine on
+
+# Passar o token (Authorization: Bearer ...) ao PHP
+RewriteCond %{HTTP:Authorization} .
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+# Tudo o que não for ficheiro ou pasta vai para o index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . index.php
